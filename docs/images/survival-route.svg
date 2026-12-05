@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="245" viewBox="0 0 1200 245" role="img" aria-labelledby="title desc">
+  <title id="title">从开局到下界的生存路线</title>
+  <desc id="desc">从工具和防护开始，准备补给和基地，制作附魔台和传送门，进入下界后按局势决定探索和返程。</desc>
+  <rect width="1200" height="245" rx="22" fill="#F2F6F2"/>
+  <g fill="none" stroke="#C3D3C9" stroke-width="3">
+    <path d="M162 108h876"/>
+  </g>
+  <g font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif">
+    <text x="54" y="56" font-weight="700" font-size="27" fill="#1C3533">从开局到下界</text>
+    <g stroke="#F2F6F2" stroke-width="6">
+      <circle cx="162" cy="108" r="20" fill="#4E7953"/>
+      <circle cx="454" cy="108" r="20" fill="#396A60"/>
+      <circle cx="746" cy="108" r="20" fill="#5F5E87"/>
+      <circle cx="1038" cy="108" r="20" fill="#80564A"/>
+    </g>
+    <g fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+      <path d="m156 113 11-11m-9-1 10 10m-5-11 6 6"/>
+      <path d="m445 107 9-6 9 6v8h-18zm0 0h18m-9 1v3"/>
+      <path d="M740 101v14m12-14v14m-12-14h12m-12 14h12m-8-10h4m-4 5h4"/>
+      <path d="m1030 112 5-9 4 5 3-4 4 8zm4 0v4h8v-4"/>
+    </g>
+    <g text-anchor="middle" font-size="22" font-weight="700" fill="#1C3533">
+      <text x="162" y="165">开局装备</text>
+      <text x="454" y="165">基地补给</text>
+      <text x="746" y="165">附魔与传送门</text>
+      <text x="1038" y="165">下界探索</text>
+    </g>
+    <g text-anchor="middle" font-size="17" fill="#425E57">
+      <text x="162" y="195">工具 · 盾牌 · 护甲</text>
+      <text x="454" y="195">储物 · 食物 · 照明</text>
+      <text x="746" y="195">完成进入下界的准备</text>
+      <text x="1038" y="195">按环境选择目标与返程</text>
+    </g>
+  </g>
+</svg>

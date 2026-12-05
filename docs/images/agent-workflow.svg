@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="302" viewBox="0 0 1200 302" role="img" aria-labelledby="title desc">
+  <title id="title">Agent 决策与执行流程</title>
+  <desc id="desc">赛事 API 提供状态，脚本生成候选，AIA 可选参与决策，脚本复核后通过官方 API 执行，结果反馈到下一轮。</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#10242C"/>
+      <stop offset="1" stop-color="#183B36"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M1 1l5 3-5 3" fill="none" stroke="#71C7A0" stroke-width="1.6" stroke-linecap="round"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="302" rx="24" fill="url(#bg)"/>
+  <g fill="none" stroke="#31564F">
+    <path d="M926 0v46h47v32m38-78v37h59v43h72V33h58M1118 0v15m-29 63v15m80-14v25h31"/>
+    <path d="M0 259h24v-35h31m-55 59h51v-19h35"/>
+  </g>
+  <g font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif">
+    <text x="54" y="56" font-weight="700" font-size="29" fill="#F4FFFA">Agent 决策与执行流程</text>
+    <g fill="#EAF7F2" stroke="#A6CEBE">
+      <rect x="54" y="96" width="240" height="103" rx="13"/>
+      <rect x="338" y="96" width="240" height="103" rx="13"/>
+      <rect x="622" y="96" width="240" height="103" rx="13"/>
+      <rect x="906" y="96" width="240" height="103" rx="13"/>
+    </g>
+    <g font-size="23" font-weight="700" fill="#142D30">
+      <text x="74" y="139">读取状态</text>
+      <text x="358" y="139">生成候选</text>
+      <text x="642" y="139">选择行动</text>
+      <text x="926" y="139">执行与回执</text>
+    </g>
+    <g font-size="17" fill="#365750">
+      <text x="74" y="171">地形 · 背包 · 生命</text>
+      <text x="358" y="171">按进度与安全条件筛选</text>
+      <text x="642" y="171">AIA 可选 · 脚本复核</text>
+      <text x="926" y="171">调用赛事官方 HTTP API</text>
+    </g>
+    <g fill="none" stroke="#71C7A0" stroke-width="2" marker-end="url(#arrow)">
+      <path d="M303 147h25"/>
+      <path d="M587 147h25"/>
+      <path d="M871 147h25"/>
+      <path d="M1026 209v30q0 11-12 11H187q-13 0-13-11v-30"/>
+    </g>
+    <rect x="507" y="231" width="186" height="38" rx="19" fill="#183B36"/>
+    <text x="600" y="255" fill="#C2EDDA" font-size="17" text-anchor="middle">刷新状态，进入下一轮</text>
+  </g>
+</svg>
